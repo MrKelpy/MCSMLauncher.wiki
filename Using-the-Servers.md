@@ -64,5 +64,12 @@
 * **[⚠️ Use Responsibly ⚠️] Use UPnP** - Whether to allow MCSM to automatically set up your router to port forward incoming traffic to your server's IP or not. This might not always work due to the specifications of your router. If you're not familiar with this concept, check out the [Wikipedia Article on Port Forwarding](https://en.wikipedia.org/wiki/Port_forwarding). TLDR: You don't need a virtual network to play with others, you just create the server, run it, and that's it.
 
 * **Open Server Folder** - If all of this still isn't enough customisation for you, you can always click this button to open the server files and interact with them directly. **Use this at your own risk.**
- 
 
+# Backups
+ ‎ ‎ ‎ MCSM comes equipped with an automatic backup creation system, with two separate types of backups, the `Playerdata` and the `Server` backup types. Let's take a look at how each of them behave and work.
+
+* **Server Backups** - These are the normal backups you're used to. Once a server starts, these are created every **two hours** and are stored over at the `Server Backups Path`. This path can be changed in the options menu for each server.
+
+* **Playerdata Backups** - Due to my personal incredible inability to stay alive whilst playing Minecraft (Seriously, I single-handedly surpassed the collective amount of deaths of every single one of my friends in a server once), I added in the Playerdata Backups. These are way lighter and way more frequent types of backups that are created every 5 minutes, storing only the playerdata for every world in the server. (Yes, you can use Multiverse with this). These are stored over at the `Playerdata Backups Path`, which can be changed in the options menu for each server.
+
+ ‎ ‎ ‎ **Every backup type supports UNC-Styled paths, meaning that you can send the backups directly into a backup server.**
