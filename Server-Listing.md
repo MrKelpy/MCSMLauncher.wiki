@@ -12,6 +12,8 @@
 
 * **Server IP** - When the server starts up, the currently used IP:PORT combination will be displayed (Unless a custom server IP is specified). Clicking on this option will copy the text in it to the clipboard.
 
+* **Start Button** - This will start up the server, aswell as two other processes. One that tracks the current state of the server so the "Running" button can be updated, and another that handles the backups.
+
 ## Options Menu
  ‎ ‎ ‎ After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customization. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
 <br><br>
