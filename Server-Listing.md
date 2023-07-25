@@ -17,7 +17,7 @@
 * **Refresh** - Refreshes the grid.
 
 ## Options Menu
- ‎ ‎ ‎ After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customization. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
+ ‎ ‎ ‎ After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customisation. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
 <br><br>
 <p align="center">
   <img src="https://github.com/MrKelpy/MCSMLauncher/assets/58192513/790f9aa0-c3ea-4521-ae7b-cd25194c4c84">
@@ -62,5 +62,7 @@
 * **Spawn Protection** - Whether to turn on spawn protection for this server or not.
 
 * **[⚠️ Use Responsibly ⚠️] Use UPnP** - Whether to allow MCSM to automatically set up your router to port forward incoming traffic to your server's IP or not. This might not always work due to the specifications of your router. If you're not familiar with this concept, check out the [Wikipedia Article on Port Forwarding](https://en.wikipedia.org/wiki/Port_forwarding). TLDR: You don't need a virtual network to play with others, you just create the server, run it, and that's it.
+
+* **Open Server Folder** - If all of this still isn't enough customisation for you, you can always click this button to open the server files and interact with them directly. **Use this at your own risk.**
  
 
