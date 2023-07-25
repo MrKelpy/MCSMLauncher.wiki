@@ -1,0 +1,12 @@
+# Server Creation Options
+After booting up the MCSM Launcher, you will find 4 different settings in the `New Server` creation page. Let's look at them and understand what they do.
+<br><br>
+![imagem](https://github.com/MrKelpy/MCSMLauncher/assets/58192513/9909afdb-bc8b-4431-9053-27ace6354025)
+
+* **Server Name** - The server name box simply defines the name of the server internally. Essentially, when you create a server the app will need a way to differentiate it from others (And... so will you!), and it separates each server through directories inside the `/servers/` directory, named with your server name. Since this will rename physical directories, there are some names and characters that cannot be used (Such as `?`, `:`, `*`, `CON`...)
+
+* **Server Type** - The server type dropdown defines the type of the server to create, be it a `Spigot Server`, `Vanilla Server`, `Vanilla Snapshot Server` or `Forge Server`. Depending on the selected server type, the `Server Versions` will also change accordingly.
+
+* **Server Version** - The **minecraft** server version to use. This will vary depending on the available versions for the selected server type.
+
+* **Java Version** - The Java Version used by the selected server version. Check the [Requirements Page in the Minecraft Wiki](https://minecraft.fandom.com/wiki/Server/Requirements) for more information.
