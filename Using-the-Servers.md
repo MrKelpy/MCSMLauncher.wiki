@@ -37,7 +37,7 @@
 
 * **World Size** - The world size.
 
-* **Server/Playerdata Backups** - See Backups.
+* **Server/Playerdata Backups** - See [Backups](https://github.com/MrKelpy/MCSMLauncher/wiki/Using-the-Servers#backups).
 
 * **Java Runtime** - The Java Runtime path for your server.
 
