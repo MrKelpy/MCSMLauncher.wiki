@@ -8,6 +8,7 @@
 
 # Installation
  ‎ ‎ ‎ The installation is extremely simple. Just head over to the [Releases Page](https://github.com/MrKelpy/MCSMLauncher/releases) and download the latest installer executable. Run it, and there you go, everything's ready! Search up "MCSM Launcher" on your search bar, and it will most likely appear in there by default.
+ ‎ ‎ ‎ * The app accesses %appdata%, so make sure that you have the right permissions to do so.
 
 # Special Thanks
 * To my awesome friends, for playing with me and allowing me to be the server host, so I could test out every iteration of this program.
