@@ -1,4 +1,3 @@
-# Server Creation Options
 After booting up the MCSM Launcher, you will find 4 different settings in the `New Server` creation page. Let's look at them and understand what they do.
 <br><br>
 ![imagem](https://github.com/MrKelpy/MCSMLauncher/assets/58192513/9909afdb-bc8b-4431-9053-27ace6354025)
