@@ -11,5 +11,52 @@
 * **Server Name** - Even though this is simply the server name, represented by the directory name in the `/servers` directory, you should only use the built-in options to change its name.
 
 * **Server IP** - When the server starts up, the currently used IP:PORT combination will be displayed (Unless a custom server IP is specified). Clicking on this option will copy the text in it to the clipboard.
+
+## Options Menu
+ ‎ ‎ ‎ After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customization. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
+<br><br>
+<p align="center">
+  <img src="https://github.com/MrKelpy/MCSMLauncher/assets/58192513/790f9aa0-c3ea-4521-ae7b-cd25194c4c84">
+</p>
+<br><br>
+ ‎ ‎ ‎ Let's have a brief look at what each setting does, so you can better customise your own minecraft servers.
+
+* **Server Name** - This is where you can change your server's name.
+
+* **Allocated RAM** - The amount of RAM allocated for your server.
+
+* **Server Base Port** - The base port for your server. Essentially, MCSM will try to open your server in a certain port, **however** if it is already taken, it will move up to the next port, and so on, until it finds a free one. The base port is the one where it starts trying.
+
+* **Seed** - The world seed.
+
+* **Level Type** - The world type. You can check different parameters for this setting in the Minecraft/Mod Wikis.
+
+* **World Size** - The world size.
+
+* **Server/Playerdata Backups** - See Backups.
+
+* **Java Runtime** - The Java Runtime path for your server.
+
+* **Gamemode** - The default gamemode
+
+* **Difficulty** - The server's difficulty
+
+* **Cracked** - Whether or not to allow cracked minecraft accounts to join the server (No one will have skins if this mode is activated).
+
+* **Command Blocks** - Whether to enable command blocks or not.
+
+* **PVP** - Whether to enable PVP or not.
+
+* **Allow Flight** - Whether to enable flight or not.
+
+* **Hardcore** - Whether to make the server Hardcore or not.
+
+* **Playerdata Backups** - Whether to turn on the Playerdata Backups for this server or not.
+
+* **Server Backups** - Whether to turn on the Server Backups for this server or not.
+
+* **Spawn Protection** - Whether to turn on spawn protection for this server or not.
+
+* **[⚠️ Use Responsibly ⚠️] Use UPnP** - Whether to allow MCSM to automatically set up your router to port forward incoming traffic to your server's IP or not. This might not always work due to the specifications of your router. If you're not familiar with this concept, check out the [Wikipedia Article on Port Forwarding](https://en.wikipedia.org/wiki/Port_forwarding). TLDR: You don't need a virtual network to play with others, you just create the server, run it, and that's it.
  
 
