@@ -16,7 +16,7 @@
 
 * **Refresh** - Refreshes the grid.
 
-## Options Menu
+# Options Menu
  ‎ ‎ ‎ After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customisation. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
 <br><br>
 <p align="center">
