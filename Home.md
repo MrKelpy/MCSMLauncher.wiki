@@ -5,7 +5,7 @@
 ![imagem](https://github.com/MrKelpy/MCSMLauncher/assets/58192513/1971f7ed-b8a0-454c-b910-d3020aad4fa0)
 
 # Installation
- ‎ ‎ ‎ The installation is extremely simple. Just head over to the [Releases Page](https://github.com/MrKelpy/MCSMLauncher/releases) and download the latest installer executable. Run it, and there you go, everything's ready! Search up "MCSM Launcher" on your search bar, and it will most likely appear in there by default.
+ ‎ ‎ ‎ The installation is extremely simple. Just head over to the [Releases Page](https://github.com/MrKelpy/MCSMLauncher/releases) and download the latest installer executable. Run it, and there you go, everything's ready! Search up "MCSM Launcher" on your search bar, and it will most likely appear in there by default.  
  ‎ ‎ ‎ * The app accesses %appdata%, so make sure that you have the right permissions to do so.
 
 # Extra Information
