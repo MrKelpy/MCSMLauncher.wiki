@@ -61,7 +61,7 @@
 
 * **Spawn Protection** - Whether to turn on spawn protection for this server or not.
 
-* **Use GUI** - Whether or not to use the default server GUI.
+* **Use GUI** - Whether or not to use the default server GUI. (Using it may cause performance issues).
 
 * **[⚠️ Use Responsibly ⚠️] Use UPnP** - Whether to allow MCSM to automatically set up your router to port forward incoming traffic to your server's IP or not. This might not always work due to the specifications of your router. If you're not familiar with this concept, check out the [Wikipedia Article on Port Forwarding](https://en.wikipedia.org/wiki/Port_forwarding). TLDR: You don't need a virtual network to play with others, you just create the server, run it, and that's it.
 
