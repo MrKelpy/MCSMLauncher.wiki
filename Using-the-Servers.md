@@ -75,3 +75,14 @@
 * **Playerdata Backups** - Due to my personal incredible inability to stay alive whilst playing Minecraft (Seriously, I single-handedly surpassed the collective amount of deaths of every single one of my friends in a server once), I added in the Playerdata Backups. These are way lighter and way more frequent types of backups that are created every 5 minutes, storing only the playerdata for every world in the server. (Yes, you can use Multiverse with this). These are stored over at the `Playerdata Backups Path`, which can be changed in the options menu for each server.
 
  ‎ ‎ ‎ **Every backup type supports UNC-Styled paths, meaning that you can send the backups directly into a backup server.**
+
+# RCON
+ ‎ ‎ ‎ If you're running the server without the GUI, you're probably still going to want to send in commands through the console. To do this, you should use RCON. This is pretty easy, so lets take a look at how its done.  
+ ‎ ‎ ‎ Firstly, turn off the MCSM Launcher AND the server you're running - This avoids many issues with the MCSM overwriting your changes.  
+ ‎ ‎ ‎ Navigate to your server's installation folder (`%APPDATA`/.MCSMLauncher/servers/YOURSERVER) and open the server.properties file. There, you'll see many settings, but you should be able to locate one called `rcon.enabled`. Set it to true.  
+ ‎ ‎ ‎ After doing that, set up the settings below in the following way: (If they don't exist, create them)
+```
+rcon.port=25575 (Or another port of your choice)
+rcon.password=PASSWORD (Change this to your own password)
+```
+ ‎ ‎ ‎ And... you're pretty much done. Now you just need to install an RCON client and connect to your server! (Uh, turn it on first). I recommend the usage of [Gorcon's RCon-CLI Client](https://github.com/gorcon/rcon-cli) - It gets the job done and is pretty straightforward. Remember that the IP Address to insert is your machine's!
