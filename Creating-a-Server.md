@@ -12,7 +12,7 @@ After booting up the Glowberry Launcher, you will find 4 different settings in t
 * **Java Version** - The Java Version used by the selected server version. Check the [Requirements Page in the Minecraft Wiki](https://minecraft.fandom.com/wiki/Server/Requirements) for more information.
 
 # Console Colours
- ‎ ‎ ‎ The console is present on the right-hand side of the screen, and shows all of the output from the server creation. `Grey/Black` text signifies general information, `Orange` text signifies warnings and `Dark Red` text signifies errors. These last ones WILL stop the execution of the server creation and delete any generated files. You needn't worry about the others. When `Bright Green` text appears, you're done!<br><br>
+The console is present on the right-hand side of the screen, and shows all of the output from the server creation. `Grey/Black` text signifies general information, `Orange` text signifies warnings and `Dark Red` text signifies errors. These last ones WILL stop the execution of the server creation and delete any generated files. You needn't worry about the others. When `Bright Green` text appears, you're done!<br><br>
 ![imagem](https://github.com/MrKelpy/MCSMLauncher/assets/58192513/742c5361-4b92-437d-9837-5d1f4556ac7e)
 
 # Troubleshooting
