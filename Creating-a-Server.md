@@ -16,4 +16,4 @@ The console is present on the right-hand side of the screen, and shows all of th
 ![imagem](https://github.com/MrKelpy/MCSMLauncher/assets/58192513/742c5361-4b92-437d-9837-5d1f4556ac7e)
 
 # Troubleshooting
- ‎ ‎ ‎ You should only need to troubleshoot things when a dark red message comes up, meaning that an error occured. 9 out of 10 times, it will be related to the Java Version you're using, so watch out! If that's not the case, google the error provided in the console/logs, and you're likely to figure out a solution.
+You should only need to troubleshoot things when a dark red message comes up, meaning that an error occured. 9 out of 10 times, it will be related to the Java Version you're using, so watch out! If that's not the case, google the error provided in the console/logs, and you're likely to figure out a solution.
